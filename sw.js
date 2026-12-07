@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ridwaan-store-v2.6.1';
+const CACHE_NAME = 'ridwaan-store-v2.6.2';
 const APP_SHELL = [
   '/',
   '/index.html',
@@ -8,6 +8,7 @@ const APP_SHELL = [
   '/state-normalizer.js',
   '/dialog.js',
   '/product-card.js',
+  '/order-pricing.js',
   '/script.js',
   '/manifest.webmanifest',
   '/icons/icon-source.svg'
